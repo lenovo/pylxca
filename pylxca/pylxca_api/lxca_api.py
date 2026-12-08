@@ -885,7 +885,7 @@ class lxca_api(with_metaclass(Singleton, object)):
 
     def get_set_osimage(self, dict_handler = None):
         '''
-        Reference URL: http://10.240.61.40:8131/help/topic/com.lenovo.lxca_restapis_all.doc/rest_apis_os_deployment_resources.html?cp=0_4_5
+        Reference URL: http://<IP>:<PORT>/help/topic/com.lenovo.lxca_restapis_all.doc/rest_apis_os_deployment_resources.html?cp=0_4_5
         commands construction:
         - osimages() 									<< GET  command   ::DONE
         - osimages(imageType=<DUD,BOOT,OS,OSPROFILE>)  	<< POST command   ::DONE
