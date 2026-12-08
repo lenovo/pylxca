@@ -2,7 +2,7 @@
 	"connect": {
 		"description": "Connect to LXCA",
 		"additional_detail": ["The following example connects to the Lenovo XClarity Administrator server using the HTTPS address 192.0.2.0 and user ID USER1.",
-			"connect --url https://192.0.2.0 --user USER1 --noverify"],
+			"connect --url https://<IP> --user USER1 --noverify"],
 		"cmd_args": [
 			[{
 					"args": "-l,--url",
@@ -1896,9 +1896,9 @@
           "The following example list all host settings",
           "osimages hostsettings -v hostsettings",
           "The following example create host settings",
-          "osimages hostsetttings --action create --osimages_dict '{u\"hosts\": [{u\"storageSettings\": {u\"targetDevice\": u\"localdisk\"}, u\"uuid\": u\"A1445C6FDBAA11E6A87F86E06E3ACCCC\", u\"networkSettings\": {u\"dns2\": u\"\", u\"dns1\": u\"10.240.0.10\", u\"hostname\": u\"nodeundefined\", u\"vlanId\": 0, u\"selectedMAC\": u\"AUTO\", u\"gateway\": u\"10.243.0.1\", u\"subnetMask\": u\"255.255.240.0\", u\"mtu\": 1500, u\"prefixLength\": 64, u\"ipAddress\": u\"10.243.27.27\"}}]}' -v result",
+          "osimages hostsetttings --action create --osimages_dict '{u\"hosts\": [{u\"storageSettings\": {u\"targetDevice\": u\"localdisk\"}, u\"uuid\": u\"A1445C6FDBAA11E6A87F86E06E3ACCCC\", u\"networkSettings\": {u\"dns2\": u\"\", u\"dns1\": u\"<IP>\", u\"hostname\": u\"nodeundefined\", u\"vlanId\": 0, u\"selectedMAC\": u\"AUTO\", u\"gateway\": u\"<IP>\", u\"subnetMask\": u\"<IP>\", u\"mtu\": 1500, u\"prefixLength\": 64, u\"ipAddress\": u\"<IP>\"}}]}' -v result",
           "The following example update host settings",
-          "osimages hostsetttings --action update --update True --osimages_dict '{u\"hosts\": [{u\"storageSettings\": {u\"targetDevice\": u\"localdisk\"}, u\"uuid\": u\"A1445C6FDBAA11E6A87F86E06E3ACCCC\", u\"networkSettings\": {u\"dns2\": u\"\", u\"dns1\": u\"10.240.0.10\", u\"hostname\": u\"nodeundefined\", u\"vlanId\": 0, u\"selectedMAC\": u\"AUTO\", u\"gateway\": u\"10.243.0.1\", u\"subnetMask\": u\"255.255.240.0\", u\"mtu\": 1500, u\"prefixLength\": 64, u\"ipAddress\": u\"10.243.27.27\"}}]}' -v result",
+          "osimages hostsetttings --action update --update True --osimages_dict '{u\"hosts\": [{u\"storageSettings\": {u\"targetDevice\": u\"localdisk\"}, u\"uuid\": u\"A1445C6FDBAA11E6A87F86E06E3ACCCC\", u\"networkSettings\": {u\"dns2\": u\"\", u\"dns1\": u\"<IP>\", u\"hostname\": u\"nodeundefined\", u\"vlanId\": 0, u\"selectedMAC\": u\"AUTO\", u\"gateway\": u\"<IP>\", u\"subnetMask\": u\"<IP>\", u\"mtu\": 1500, u\"prefixLength\": 64, u\"ipAddress\": u\"<IP>\"}}]}' -v result",
           "delete host Setting with uuid ",
           "osimages hostsettings --action delete -o '{\"uuid\": \"A1445C6FDBAA11E6A87F86E06E3AFFFF\"}' -v result"
         ],
@@ -1937,7 +1937,7 @@
         "additional_detail": ["The following example list downloaded osimages",
                               "osimages hostplatforms",
                               "This example deploy os to device specified by uuid",
-                              "osimages hostplatforms --osimages_dict '{\"networkSettings\":{\"dns1\": \"10.240.0.10\",\"dns2\":\"10.240.0.11\",\"gateway\":\"10.240.28.1\",\"ipAddress\":\"10.240.29.226\",\"mtu\":1500,\"prefixLength\":64,\"selectedMac\":\"AUTO\",\"subnetMask\":\"255.255.252.0\",\"vlanId\":521},\"selectedImage\":\"rhels7.3|rhels7.3-x86_64-install-Minimal\",\"storageSettings\":{\"targetDevice\":\"localdisk\"},\"uuid\":\"B918EDCA1B5F11E2803EBECB82710ADE\"}'"
+                              "osimages hostplatforms --osimages_dict '{\"networkSettings\":{\"dns1\": \"<IP>\",\"dns2\":\"<IP>\",\"gateway\":\"<IP>\",\"ipAddress\":\"<IP>\",\"mtu\":1500,\"prefixLength\":64,\"selectedMac\":\"AUTO\",\"subnetMask\":\"<IP>\",\"vlanId\":521},\"selectedImage\":\"rhels7.3|rhels7.3-x86_64-install-Minimal\",\"storageSettings\":{\"targetDevice\":\"localdisk\"},\"uuid\":\"B918EDCA1B5F11E2803EBECB82710ADE\"}'"
         ],
         "help": " Retrieve information about the host platforms and deploy operating-system images to the host platforms as a job",
         "subcmd_args": [
@@ -2026,9 +2026,9 @@
           "The following example specifig remote file servers",
           "osimages remotefileservers -v remotefileservers -o '{\"id\": \"1\"}' -v remotefileservers_id",
           "Create remote file server entry for FTP server",
-          "osimages remotefileservers -o '{\"username\": \"guest\", \"password\": \"password\",  \"displayName\": \"new_ftp_207\", \"port\": 21, \"address\":\"10.211.2.243\",\"protocol\":\"FTP\"}' -v remotefileservers",
+          "osimages remotefileservers -o '{\"username\": \"guest\", \"password\": \"password\",  \"displayName\": \"new_ftp_207\", \"port\": 21, \"address\":\"<IP>\",\"protocol\":\"FTP\"}' -v remotefileservers",
           "Update remote file server entry",
-          "osimages remotefileservers -o '{\"putid\": \"1\", \"displayName\": \"new_ftp_207\", \"port\": 21, \"address\":\"10.211.2.243\",\"protocol\":\"FTP\"}' -v result",
+          "osimages remotefileservers -o '{\"putid\": \"1\", \"displayName\": \"new_ftp_207\", \"port\": 21, \"address\":\"<IP>\",\"protocol\":\"FTP\"}' -v result",
           "delete remote file server entry",
           "osimages remotefileservers -o '{\"deleteid\": \"1\"}' -v result"
 
